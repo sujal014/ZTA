@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zero Trust — Core Principles</title>
+  <link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="logo">
+        <div class="mark">ZT</div>
+        <div>
+          <h1>The Zero Trust Architecture — Deep Dive</h1>
+          <div style="color:var(--muted);font-size:13px">Security research • Architecture • Best practices</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Overview</a>
+        <a href="principles.html">Principles</a>
+        <a href="components.html">Components</a>
+        <a href="migration.html">Migration</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="case-studies.html">Case Studies</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h2>Core Principles</h2>
+      <p>The Zero Trust model is built on three foundational principles, as widely defined by security experts and standards bodies like NIST:</p>  
+      
+      <ul>
+        <li><strong>Verify explicitly: </strong>Every access request must be fully authenticated and authorized before being granted. This decision must be based on all available data points, including:</li>
+        <br>
+        <ul>
+            <li><b>User Identity: </b>Is the user who they say they are? (e.g., Multi-Factor Authentication)</li>
+            <li><b>Device Posture: </b>Is the device compliant, patched, and free of malware?</li>
+            <li><b>Location/Context: </b>Where is the user connecting from?</li>
+            <li><b>Service/Data sensivity: </b>What is the risk associated with the resource being accessed?</li>
+        </ul>
+        <br>
+        <li><strong>Use Least privilege access: 0</strong>Users and devices are granted the absolute minimum level of access required to perform their specific job function—this is often called Just-In-Time (JIT) and Just-Enough-Access (JEA). This significantly reduces the potential "blast radius" of a compromise, limiting an attacker’s ability to move laterally across the network.</li>
+        <br>
+        <li><strong>Assume breach: </strong>Operating under the mentality that a breach is inevitable, not just possible, the architecture focuses on containing threats that have already bypassed initial defenses. This means emphasizing internal security, micro-segmentation, and comprehensive monitoring to detect and stop lateral movement quickly.</li>
+        <br>
+        <li><strong>Continuous monitoring: </strong>Log, analyze, react in real time.</li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>

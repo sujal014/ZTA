@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zero Trust — Migration</title>
+  <link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="logo">
+        <div class="mark">ZT</div>
+        <div>
+          <h1>The Zero Trust Architecture — Deep Dive</h1>
+          <div style="color:var(--muted);font-size:13px">Security research • Architecture • Best practices</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Overview</a>
+        <a href="principles.html">Principles</a>
+        <a href="components.html">Components</a>
+        <a href="migration.html">Migration</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="case-studies.html">Case Studies</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h2>How to Migrate: Phased Approach</h2>
+      <ol>
+        <li><b>Define and Prioritize: </b></li>
+        <ul>
+            <li>Identify your most critical assets (data, applications, services)—your "Protect Surface."</li>
+            <li>Map the data flows and access requests for these critical assets.</li>
+            <li>Define the ideal Zero Trust policy for this initial scope.</li>
+        </ul>
+        <br>
+        <li><b>Initial Implementation (Identity and Access): </b></li>
+        <ul>
+            <li>Implement MFA everywhere for all users and administrative accounts.</li>
+            <li>Adopt least privilege principles for high-risk users and access to critical applications.</li>
+            <li>Deploy an identity-aware proxy (part of the PEP) in front of a few select, high-value applications.</li>
+        </ul>
+        <br>
+        <li><b>Expand and Segment (Workloads and networks): </b></li>
+        <ul>
+            <li>Begin micro-segmenting critical workloads, starting with less complex environments.</li>
+            <li>Use analytics to gain full visibility into all east-west (internal) traffic.</li>
+            <li>Roll out endpoint security and management solutions to assess device health dynamically.</li>
+        </ul>
+        <br>
+        <lib><b>Optimize and Automate: </b></lib>
+        <ul>
+            <li>Integrate monitoring and analytics with the Policy Engine to enable dynamic, risk-based access policies (e.g., if a user's device health score drops, their access is automatically revoked).</li>
+            <li>Extend ZTA principles to cloud workloads, IoT/OT devices, and third-party partners.</li>
+        </ul>
+      </ol>
+    </main>
+  </div>
+</body>
+</html>

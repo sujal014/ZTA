@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zero Trust — Components</title>
+  <link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="logo">
+        <div class="mark">ZT</div>
+        <div>
+          <h1>The Zero Trust Architecture — Deep Dive</h1>
+          <div style="color:var(--muted);font-size:13px">Security research • Architecture • Best practices</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Overview</a>
+        <a href="principles.html">Principles</a>
+        <a href="components.html">Components</a>
+        <a href="migration.html">Migration</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="case-studies.html">Case Studies</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h2>Key Components</h2>
+      <p>A functioning ZTA relies on the integration of several key technology components: </p>
+      <ul>
+        <li><b>Policy Engine (PE): </b>The brain of the architecture. It evaluates the access request based on enterprise policies, device security posture, and other contextual factors to make an access decision (e.g., allow, deny, or block).</li>
+        <br>
+        <li><b>Policy Administrator (PA): </b>The enforcement mechanism. It receives the decision from the PE and instructs the Policy Enforcement Point to grant or deny the connection.</li>
+        <br>
+        <li><b>Policy Enforcement Point (PEP): </b>The gatekeeper. It is responsible for establishing, monitoring, and ultimately terminating the connection between the subject (user/device) and the resource. This is often an identity-aware proxy or application gateway.</li>
+        <br>
+        <li><b>Identity and Access Management (IAM): </b>A robust system for user and device identification, authentication, and authorization, often including Multi-Factor Authentication (MFA) and Single Sign-On (SSO).</li>
+        <br>
+        <li><b>Micro-segmentation: </b>The practice of breaking up security perimeters into small, isolated zones (down to individual workloads or applications) to enforce granular access controls and prevent lateral movement.</li>
+        <br>
+        <li><b>Cotinuous Moitoring and Analystic: </b>Tools like Security Information and Event Management (SIEM) and User and Entity Behavior Analytics (UEBA) constantly monitor traffic and behavior to detect anomalies and feed real-time risk data back to the Policy Engine.</li>
+      </ul>
+      <h4>Example Policy Snippet (Conceptual)</h4>
+      <pre><code>// High-level Zero Trust access rule
+if user.isAuthenticated() and device.isCompliant() and request.resource in user.allowedResources:
+    allow()
+else:
+    deny()</code></pre>
+    </main>
+  </div>
+  
+</body>
+</html>
